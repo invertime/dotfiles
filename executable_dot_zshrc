@@ -132,7 +132,7 @@ function yy() {
 	rm -f -- "$tmp"
 }
 
-alias ls="eza --icons always"
+alias ls="eza --icons auto"
 alias treelist="tree -a -I '.git'"
 
 alias icat="kitten icat"
@@ -183,5 +183,3 @@ export PATH="$HOME/.scripts:$PATH"
 # adding local bin to PATH
 
 export PATH="$HOME/.local/bin:$PATH"
-
-
